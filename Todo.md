@@ -21,4 +21,4 @@
 - [X] Add screenshot
 - [ ] Add option to start app in debug mode --> compile with --debug flag in elm so that user can send report
 - [ ] Add keyboard shortcuts
-- [ ] Select docset by typing i.e. "haskell:" or "haskell<tab>"
+- [ ] Select docset by typing e.g. "haskell:" or "haskell<tab>"
